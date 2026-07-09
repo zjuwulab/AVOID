@@ -1,0 +1,1 @@
+Acoustic noise and Vibration Optimized dIffusion gradient Design (AVOID) : This repository provides MATLAB code for transfer-function-guided OGSE waveform optimization, acoustic/vibration/PNS analysis, and figure reproduction.
