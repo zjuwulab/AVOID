@@ -1,0 +1,14 @@
+# Generated outputs
+results/
+validation/results/
+
+# MATLAB editor and cache files
+*.asv
+*.autosave
+*.mex*
+slprj/
+codegen/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
